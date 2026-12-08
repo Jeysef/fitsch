@@ -8,3 +8,10 @@ allowBuilds:
   '@parcel/watcher': true
   core-js: false
   esbuild: true
+
+overrides:
+  '@solidjs/start>h3': '>=2.0.2'
+  srvx: '>=0.11.13'
+  'minimatch@^10': '>=11.0.8'
+  tar: '>=8.0.2'
+  tinypool: '>=2.1.2'
